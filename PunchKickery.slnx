@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PunchKickery.vcxproj" Id="829911c8-b04d-45d9-b504-36786056e1c6" />
+</Solution>
