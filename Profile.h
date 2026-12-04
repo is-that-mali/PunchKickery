@@ -19,5 +19,3 @@ public:
     void SetDetails(std::string name, int age, std::string primaryArt, int yearsTrained);
     void GetDetails(std::string& name, int& age, std::string& primaryArt, int& yearsTrained);
 };
-
-
